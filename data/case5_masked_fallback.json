@@ -1,0 +1,20 @@
+{
+  "id": "CASE-005",
+  "name": "Evan Rao",
+  "email": "evan.r@example.com",
+  "phone": "98765 43210",
+  "currentRole": "Data Analyst",
+  "transitionType": "NEW_HIRE_ONBOARDING",
+  "currentSkills": ["Python", "SQL"],
+  "targetJD": {
+    "role": "Data Engineer",
+    "requiredSkills": ["Python", "SQL", "Spark"],
+    "version": "1.2"
+  },
+  "weeklyCapacityHours": 40,
+  "interviewFeedback": {
+    "positives": ["Strong SQL"],
+    "gaps": ["No distributed processing experience"]
+  },
+  "metadata": {"source": "HR_PORTAL", "timestamp": "2026-11-25T09:30:00Z"}
+}

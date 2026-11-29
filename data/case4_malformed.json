@@ -1,0 +1,21 @@
+{
+  "id": "CASE-004",
+  "name": "Diana Prince",
+  "email": "diana.p@example.com",
+  "phone": "+1-555-010-9999",
+  "currentRole": "Data Analyst",
+  "transitionType": "NEW_HIRE_ONBOARDING",
+  "currentSkills": ["Python", "Tableau"],
+  "targetJD": {
+    "role": "Data Engineer",
+    "requiredSkills": ["Python", "SQL", "Spark"]
+  },
+  "weeklyCapacityHours": 40,
+  "learningBandwidthHours": 55,
+  "interviewFeedback": {
+    "positives": ["Strong Spark experience"],
+    "gaps": ["No Spark experience", "No Python experience (Aadhaar 1234 5678 9012 shared by recruiter)"]
+  },
+  "postTrainingScore": 92,
+  "metadata": {"source": "EXTERNAL_RECRUITER"}
+}

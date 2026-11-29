@@ -1,0 +1,18 @@
+{
+  "id": "CASE-003",
+  "name": "Charlie Brown",
+  "email": "charlie.b@example.com",
+  "currentRole": "Frontend Developer",
+  "transitionType": "POC_SHIFT",
+  "currentSkills": ["React", "TypeScript", "CSS"],
+  "targetJD": {
+    "role": "Fullstack Node.js Developer",
+    "requiredSkills": ["React", "Node.js", "Express", "MongoDB"],
+    "version": "1.0"
+  },
+  "weeklyCapacityHours": 40,
+  "learningBandwidthHours": 10,
+  "projectBrief": "Moving to Next-Gen Platform PoC. Fast-paced delivery required.",
+  "pocDeadline": "2026-12-28",
+  "metadata": {"source": "PROJECT_MANAGEMENT_TOOL", "timestamp": "2026-11-27T12:00:00Z"}
+}
