@@ -47,6 +47,38 @@ run *args:
 hooks:
     uv run pre-commit run --all-files
 
+# Push this branch and open a PR to main with the PR template (add --web or --draft)
+pr *args:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    command -v gh >/dev/null || { echo "gh CLI not found: https://cli.github.com"; exit 1; }
+    branch="$(git branch --show-current)"
+    if [ -z "$branch" ] || [ "$branch" = "main" ]; then
+        echo "You're on '${branch:-detached HEAD}'. Create a feature branch first: git switch -c <type>/<short-name>"
+        exit 1
+    fi
+    if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+        echo "Warning: you have uncommitted changes; they won't be in the PR."
+    fi
+    git fetch --quiet origin main
+    ahead="$(git rev-list --count origin/main..HEAD)"
+    if [ "$ahead" -eq 0 ]; then
+        echo "No commits ahead of origin/main. Commit something first."
+        exit 1
+    fi
+    existing="$(gh pr list --head "$branch" --state open --json url --jq '.[0].url')"
+    git push -u origin "$branch"
+    if [ -n "$existing" ]; then
+        echo "PR already open, pushed new commits: $existing"
+        exit 0
+    fi
+    title="$(git log -1 --format=%s)"
+    if [ "$ahead" -gt 1 ]; then
+        title="$(git log --reverse --format=%s origin/main..HEAD | head -1)"
+    fi
+    gh pr create --base main --head "$branch" --title "$title" \
+        --body-file .github/pull_request_template.md --assignee @me {{args}}
+
 # Remove caches and build output
 clean:
     rm -rf .pytest_cache .ruff_cache .mypy_cache .coverage htmlcov dist build

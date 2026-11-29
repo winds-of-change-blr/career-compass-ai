@@ -26,6 +26,7 @@ If you already have `uv` and `just`, run `just setup` directly.
 | `just fmt` | Auto-format and fix lint issues |
 | `just check` | Lint and tests together |
 | `just run info` | Run the CLI |
+| `just pr` | Push your branch and open a PR to `main` with the PR template (`just pr --web` to edit in the browser, `just pr --draft` for a draft) |
 | `just clean` | Remove caches |
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org), for example `feat(scheduling): add weekly capacity constraint`. `just setup` makes `.gitmessage` your commit template for this repo, and a commit-msg hook rejects messages that don't match the format.
