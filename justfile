@@ -76,8 +76,16 @@ pr *args:
     if [ "$ahead" -gt 1 ]; then
         title="$(git log --reverse --format=%s origin/main..HEAD | head -1)"
     fi
+    # Request both maintainers, minus the author (GitHub won't let you review your own PR).
+    # (Written for macOS's bash 3.2: no ${x,,} and no empty arrays under set -u.)
+    me="$(gh api user --jq .login | tr '[:upper:]' '[:lower:]')"
+    reviewers=""
+    for r in nirajkmr007 krishnaranjan92; do
+        [ "$r" = "$me" ] || reviewers="${reviewers:+$reviewers,}$r"
+    done
     gh pr create --base main --head "$branch" --title "$title" \
-        --body-file .github/pull_request_template.md --assignee @me {{args}}
+        --body-file .github/pull_request_template.md --assignee @me \
+        ${reviewers:+--reviewer "$reviewers"} {{args}}
 
 # Remove caches and build output
 clean:
