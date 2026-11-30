@@ -1,0 +1,41 @@
+# Fails unless every required reviewer (other than the PR author) has approved
+# the latest commit. Make "required-approvals" a required status check on main.
+name: required-approvals
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions:
+  pull-requests: read
+
+jobs:
+  required-approvals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check approvals from required reviewers
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          REQUIRED: "nirajkmr007 krishnaranjan92"
+        run: |
+          set -euo pipefail
+          # Latest review state per reviewer, counting only reviews on the current head commit.
+          approved=$(gh api --paginate "repos/$REPO/pulls/$PR/reviews" \
+            --jq "[.[] | select(.commit_id == \"$HEAD_SHA\") | select(.state != \"COMMENTED\")]
+                  | group_by(.user.login) | map(last) | map(select(.state == \"APPROVED\")) | .[].user.login")
+          missing=""
+          for r in $REQUIRED; do
+            [ "${r,,}" = "${AUTHOR,,}" ] && continue
+            echo "$approved" | grep -qix "$r" || missing="$missing $r"
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::Waiting for approval from:$missing"
+            exit 1
+          fi
+          echo "All required reviewers have approved."
