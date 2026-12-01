@@ -1,0 +1,20 @@
+{
+  "id": "CASE-002",
+  "name": "Bob Smith",
+  "email": "bob.s@example.com",
+  "currentRole": "Senior Software Engineer",
+  "transitionType": "INTERNAL_PROMOTION",
+  "currentSkills": ["Python", "Microservices", "CI/CD"],
+  "targetJD": {
+    "role": "Solutions Architect",
+    "requiredSkills": ["Python", "System Design", "Cloud Architecture", "Leadership"],
+    "version": "2.1"
+  },
+  "weeklyCapacityHours": 45,
+  "learningBandwidthHours": 4,
+  "performanceData": {
+    "lastAppraisalScore": 4.5,
+    "360Feedback": "Excellent delivery, needs more strategic architectural thinking"
+  },
+  "metadata": {"source": "INTERNAL_ERP", "timestamp": "2026-11-26T11:00:00Z"}
+}

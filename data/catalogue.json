@@ -1,0 +1,30 @@
+{
+  "version": "cat-1.0",
+  "track_policies": {
+    "NEW_HIRE_ONBOARDING": {"pass_threshold": 70, "reviewer_role": "HIRING_MANAGER", "evaluation_style": "Hands-on lab", "hours_multiplier": 1.0},
+    "INTERNAL_PROMOTION":  {"pass_threshold": 80, "reviewer_role": "PROMOTION_PANEL_SME", "evaluation_style": "Design review and presentation", "hours_multiplier": 1.0},
+    "POC_SHIFT":           {"pass_threshold": 70, "reviewer_role": "POC_MANAGER", "evaluation_style": "PoC demo against the brief", "hours_multiplier": 0.75}
+  },
+  "modules": [
+    {"skill": "Java", "title": "Java Foundations", "hours": 16, "prerequisites": [], "keywords": ["java"], "sme_group": "Java SME", "evaluation_task": "Build and unit-test a small service in Java"},
+    {"skill": "Spring Boot", "title": "Spring Boot Services", "hours": 14, "prerequisites": ["Java"], "keywords": ["spring"], "sme_group": "Java SME", "evaluation_task": "Deliver a REST service with persistence and tests"},
+    {"skill": "SQL", "title": "SQL for Engineers", "hours": 10, "prerequisites": [], "keywords": ["sql", "database"], "sme_group": "Data SME", "evaluation_task": "Write and tune queries against a sample schema"},
+    {"skill": "Python", "title": "Python for Engineers", "hours": 12, "prerequisites": [], "keywords": ["python"], "sme_group": "Python SME", "evaluation_task": "Build a tested CLI utility"},
+    {"skill": "AWS", "title": "AWS Core Services", "hours": 16, "prerequisites": [], "keywords": ["cloud", "aws"], "sme_group": "Cloud SME", "evaluation_task": "Deploy a service on AWS with IAM, networking and monitoring"},
+    {"skill": "Docker", "title": "Containers with Docker", "hours": 10, "prerequisites": [], "keywords": ["container", "docker"], "sme_group": "Platform SME", "evaluation_task": "Containerise a service and publish a hardened image"},
+    {"skill": "Kubernetes", "title": "Kubernetes Operations", "hours": 14, "prerequisites": ["Docker"], "keywords": ["orchestrat", "kubernetes", "k8s"], "sme_group": "Platform SME", "evaluation_task": "Deploy and roll out a service on a cluster with probes and autoscaling"},
+    {"skill": "System Design", "title": "System Design Fundamentals", "hours": 14, "prerequisites": [], "keywords": ["architect", "design", "strategic"], "sme_group": "Architecture SME", "evaluation_task": "Produce and defend a design for a scalable service"},
+    {"skill": "Cloud Architecture", "title": "Cloud Architecture Patterns", "hours": 16, "prerequisites": ["AWS", "System Design"], "keywords": ["architect", "cloud"], "sme_group": "Architecture SME", "evaluation_task": "Present a multi-region reference architecture with trade-offs"},
+    {"skill": "Leadership", "title": "Technical Leadership", "hours": 12, "prerequisites": [], "keywords": ["leadership", "mentor", "stakeholder"], "sme_group": "Engineering Leadership", "evaluation_task": "Lead a design review and write a decision record"},
+    {"skill": "React", "title": "React Applications", "hours": 14, "prerequisites": [], "keywords": ["react"], "sme_group": "Frontend SME", "evaluation_task": "Ship a component-driven React feature"},
+    {"skill": "TypeScript", "title": "TypeScript in Practice", "hours": 8, "prerequisites": [], "keywords": ["typescript"], "sme_group": "Frontend SME", "evaluation_task": "Migrate a module to strict TypeScript"},
+    {"skill": "CSS", "title": "Modern CSS", "hours": 6, "prerequisites": [], "keywords": ["css"], "sme_group": "Frontend SME", "evaluation_task": "Build a responsive layout"},
+    {"skill": "Node.js", "title": "Node.js Runtime and APIs", "hours": 12, "prerequisites": [], "keywords": ["node", "backend", "platform"], "sme_group": "Backend SME", "evaluation_task": "Build an async API service with tests"},
+    {"skill": "Express", "title": "Express Web Services", "hours": 8, "prerequisites": ["Node.js"], "keywords": ["express"], "sme_group": "Backend SME", "evaluation_task": "Deliver REST endpoints with validation and error handling"},
+    {"skill": "MongoDB", "title": "MongoDB Data Modelling", "hours": 10, "prerequisites": ["Node.js"], "keywords": ["mongo", "nosql"], "sme_group": "Data SME", "evaluation_task": "Model a collection set and expose it through an API"},
+    {"skill": "Spark", "title": "Spark Data Processing", "hours": 16, "prerequisites": ["Python", "SQL"], "keywords": ["spark", "distributed", "big data"], "sme_group": "Data SME", "evaluation_task": "Build and tune a Spark batch job"},
+    {"skill": "Microservices", "title": "Microservice Design", "hours": 12, "prerequisites": [], "keywords": ["microservice"], "sme_group": "Architecture SME", "evaluation_task": "Decompose a monolith slice into services"},
+    {"skill": "CI/CD", "title": "CI/CD Pipelines", "hours": 8, "prerequisites": [], "keywords": ["ci/cd", "pipeline"], "sme_group": "Platform SME", "evaluation_task": "Automate build, test and deploy for a service"},
+    {"skill": "Tableau", "title": "Tableau Dashboards", "hours": 8, "prerequisites": [], "keywords": ["tableau", "dashboard"], "sme_group": "Data SME", "evaluation_task": "Publish an interactive dashboard"}
+  ]
+}

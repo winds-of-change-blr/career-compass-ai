@@ -1,0 +1,24 @@
+{
+  "id": "CASE-001",
+  "name": "Alice Green",
+  "email": "alice.g@example.com",
+  "currentRole": "Java Developer",
+  "transitionType": "NEW_HIRE_ONBOARDING",
+  "currentSkills": ["Java", "Spring Boot", "SQL"],
+  "targetJD": {
+    "role": "Cloud Java Developer",
+    "requiredSkills": ["Java", "Spring Boot", "AWS", "Docker", "Kubernetes"],
+    "version": "1.0"
+  },
+  "weeklyCapacityHours": 40,
+  "learningBandwidthHours": 6,
+  "interviewFeedback": {
+    "positives": ["Strong Core Java", "Good problem solving"],
+    "gaps": ["No Cloud experience", "Missing containerization knowledge"]
+  },
+  "week1UnsaidExpectations": [
+    "Owns the nightly reconciliation handoff from the legacy team",
+    "Expected to join the on-call rota after month two"
+  ],
+  "metadata": {"source": "HR_PORTAL", "timestamp": "2026-11-26T10:00:00Z"}
+}

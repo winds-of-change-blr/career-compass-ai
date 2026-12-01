@@ -1,0 +1,13 @@
+[
+  {"event_id": "EVT-001", "employee_id": "CASE-001", "event_type": "WORK_CRUNCH",
+   "received_on": "2026-12-10", "effective_from": "2026-12-14", "effective_to": "2026-12-27",
+   "hours_per_week": 1.5, "reason": "Q4 release freeze"},
+  {"event_id": "EVT-002", "employee_id": "CASE-002", "event_type": "LEAVE",
+   "received_on": "2026-12-08", "effective_from": "2026-12-21", "effective_to": "2027-01-01",
+   "reason": "Approved annual leave"},
+  {"event_id": "EVT-003", "employee_id": "CASE-003", "event_type": "BANDWIDTH_CHANGE",
+   "received_on": "2026-12-09", "effective_from": "2026-12-14", "hours_per_week": 4,
+   "reason": "PoC demo preparation"},
+  {"event_id": "EVT-004", "employee_id": "CASE-003", "event_type": "DEADLINE_SHIFT",
+   "received_on": "2026-12-11", "new_deadline": "2027-01-15", "reason": "Client moved PoC demo"}
+]
