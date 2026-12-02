@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker><marker id="i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3730a3"/></marker></defs><rect width="1600" height="1120" fill="#ffffff"/><text x="40" y="52" font-size="26" font-weight="bold" fill="#0f172a" text-anchor="start" >Career Compass AI: Concept of Operations</text>
+<text x="40" y="80" font-size="15" font-weight="normal" fill="#475569" text-anchor="start" >How employees, managers and L&amp;D use the system across the three career transitions. The AI drafts; people decide.</text>
+<text x="40" y="122" font-size="17" font-weight="bold" fill="#3730a3" text-anchor="start" >1. People the plans are for</text>
+<line x1="40" y1="132" x2="410" y2="132" stroke="#3730a3" stroke-width="3"/>
+<text x="470" y="122" font-size="17" font-weight="bold" fill="#0f766e" text-anchor="start" >2. Career Compass AI drafts</text>
+<line x1="470" y1="132" x2="1070" y2="132" stroke="#0f766e" stroke-width="3"/>
+<text x="1190" y="122" font-size="17" font-weight="bold" fill="#b45309" text-anchor="start" >3. People who decide</text>
+<line x1="1190" y1="132" x2="1560" y2="132" stroke="#b45309" stroke-width="3"/>
+<rect x="40" y="150" width="370" height="165" rx="10" fill="#eef0fb" stroke="#3730a3" stroke-width="1.5" />
+<rect x="56" y="164" width="149" height="22" rx="11" fill="#ffffff" stroke="#3730a3" stroke-width="1" />
+<text x="130.5" y="179" font-size="11.5" font-weight="bold" fill="#3730a3" text-anchor="middle" >Track A: Onboarding</text>
+<text x="56" y="208" font-size="16" font-weight="bold" fill="#1e1b4b" text-anchor="start" >New hire</text>
+<text x="56" y="230.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Starts when the offer is accepted (nightly batch),</text>
+<text x="56" y="247.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >then again at the Week-1 check-in when the manager</text>
+<text x="56" y="265.88" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >logs the &quot;unsaid&quot; duties.</text>
+<text x="56" y="287.82" font-size="13" font-weight="bold" fill="#1e1b4b" text-anchor="start" >Gets: an onboarding plan that covers JD gaps,</text>
+<text x="56" y="305.76" font-size="13" font-weight="bold" fill="#1e1b4b" text-anchor="start" >interview improvement areas and unsaid duties.</text>
+<rect x="40" y="330" width="370" height="165" rx="10" fill="#eef0fb" stroke="#3730a3" stroke-width="1.5" />
+<rect x="56" y="344" width="142" height="22" rx="11" fill="#ffffff" stroke="#3730a3" stroke-width="1" />
+<text x="127.0" y="359" font-size="11.5" font-weight="bold" fill="#3730a3" text-anchor="middle" >Track B: Promotion</text>
+<text x="56" y="388" font-size="16" font-weight="bold" fill="#1e1b4b" text-anchor="start" >Promotion candidate</text>
+<text x="56" y="410.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Starts in the quarterly promotion sweep (batch) or</text>
+<text x="56" y="427.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >when nominated (on demand).</text>
+<text x="56" y="449.88" font-size="13" font-weight="bold" fill="#1e1b4b" text-anchor="start" >Gets: a development plan to the target role with a</text>
+<text x="56" y="467.82" font-size="13" font-weight="bold" fill="#1e1b4b" text-anchor="start" >higher bar. Never a &quot;ready / not ready&quot; verdict.</text>
+<rect x="40" y="510" width="370" height="165" rx="10" fill="#eef0fb" stroke="#3730a3" stroke-width="1.5" />
+<rect x="56" y="524" width="198" height="22" rx="11" fill="#ffffff" stroke="#3730a3" stroke-width="1" />
+<text x="155.0" y="539" font-size="11.5" font-weight="bold" fill="#3730a3" text-anchor="middle" >Track C: Stack shift / PoC</text>
+<text x="56" y="568" font-size="16" font-weight="bold" fill="#1e1b4b" text-anchor="start" >PoC or short-assignment engineer</text>
+<text x="56" y="590.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Starts when tagged to a PoC with a brief, KT notes</text>
+<text x="56" y="607.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >and a hard demo date (on demand).</text>
+<text x="56" y="629.88" font-size="13" font-weight="bold" fill="#1e1b4b" text-anchor="start" >Gets: a compressed, must-have plan whose</text>
+<text x="56" y="647.8199999999999" font-size="13" font-weight="bold" fill="#1e1b4b" text-anchor="start" >evaluation is the PoC demo itself.</text>
+<rect x="40" y="700" width="370" height="110" rx="10" fill="#ffffff" stroke="#3730a3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="56" y="726" font-size="15" font-weight="bold" fill="#1e1b4b" text-anchor="start" >Anyone: life and work change</text>
+<text x="56" y="748.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Employee raises leave or travel. Manager raises a</text>
+<text x="56" y="765.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >release crunch, quarter-end, shift duty or a moved</text>
+<text x="56" y="783.88" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >PoC deadline.</text>
+<rect x="470" y="150" width="600" height="660" rx="14" fill="#f8fbfa" stroke="#0f766e" stroke-width="2" />
+<rect x="490" y="165" width="560" height="140" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="1.5" />
+<circle cx="518" cy="193" r="15" fill="#0f766e"/>
+<text x="518" y="198" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" >1</text>
+<text x="544" y="199" font-size="16" font-weight="bold" fill="#134e4a" text-anchor="start" >Gather and check the evidence</text>
+<text x="512" y="225.0" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >Reads resumes, interview feedback, JDs, appraisals and 360s, Week-1 notes,</text>
+<text x="512" y="243.63" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >PoC briefs, KT docs and transcripts, plus leave and calendar feeds.</text>
+<text x="512" y="262.26" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >Quality gates mask personal data and hold back incomplete or unsafe</text>
+<text x="512" y="280.89" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >records instead of guessing.</text>
+<rect x="490" y="325" width="560" height="140" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="1.5" />
+<circle cx="518" cy="353" r="15" fill="#0f766e"/>
+<text x="518" y="358" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" >2</text>
+<text x="544" y="359" font-size="16" font-weight="bold" fill="#134e4a" text-anchor="start" >Find the real gaps</text>
+<text x="512" y="385.0" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >Compares the evidence with the target role or platform, picks out unsaid</text>
+<text x="512" y="403.63" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >duties that the JD misses, and scores each skill gap with its source.</text>
+<text x="512" y="422.26" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >Leave, shifts and workload never change these scores.</text>
+<rect x="490" y="485" width="560" height="150" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="1.5" />
+<circle cx="518" cy="513" r="15" fill="#0f766e"/>
+<text x="518" y="518" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" >3</text>
+<text x="544" y="519" font-size="16" font-weight="bold" fill="#134e4a" text-anchor="start" >Draft the plan and how it will be judged</text>
+<text x="512" y="545.0" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >Orders modules so prerequisites come first and fits dates to the hours the</text>
+<text x="512" y="563.63" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >person really has. Each module gets a practical task or demo, a rubric, a</text>
+<text x="512" y="582.26" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >pass mark and a named reviewer. Everything is saved as a DRAFT with the</text>
+<text x="512" y="600.89" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >reason for each module.</text>
+<rect x="490" y="655" width="560" height="140" rx="10" fill="#e6f4f1" stroke="#0f766e" stroke-width="1.5" />
+<circle cx="518" cy="683" r="15" fill="#0f766e"/>
+<text x="518" y="688" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle" >4</text>
+<text x="544" y="689" font-size="16" font-weight="bold" fill="#134e4a" text-anchor="start" >Re-plan when the schedule changes</text>
+<text x="512" y="715.0" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >A leave, crunch or deadline event creates a new plan version with a</text>
+<text x="512" y="733.63" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >before-and-after diff. Content and pass marks stay the same; only dates</text>
+<text x="512" y="752.26" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >move. If a hard deadline is now missed, it flags &quot;at risk&quot; and suggests</text>
+<text x="512" y="770.89" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >options.</text>
+<path d="M770,305 L770,323" fill="none" stroke="#0f766e" stroke-width="2"  marker-end="url(#t)"/>
+<path d="M770,465 L770,483" fill="none" stroke="#0f766e" stroke-width="2"  marker-end="url(#t)"/>
+<path d="M770,635 L770,653" fill="none" stroke="#0f766e" stroke-width="2"  marker-end="url(#t)"/>
+<rect x="1190" y="150" width="370" height="150" rx="10" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5" />
+<circle cx="1536" cy="174" r="13" fill="#b45309"/>
+<text x="1536" y="179" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" >H</text>
+<text x="1206" y="180" font-size="15.5" font-weight="bold" fill="#78350f" text-anchor="start" >Manager (hiring, reporting or PoC)</text>
+<text x="1206" y="204.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Reviews the draft, then approves or edits it.</text>
+<text x="1206" y="221.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Chooses what to do when a plan is at risk.</text>
+<text x="1206" y="239.88" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Signs off the final evaluation.</text>
+<text x="1206" y="288" font-size="12.5" font-weight="bold" fill="#b45309" text-anchor="start" >Receives: draft plans (3), new versions with diff (4)</text>
+<rect x="1190" y="320" width="370" height="110" rx="10" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5" />
+<circle cx="1536" cy="344" r="13" fill="#b45309"/>
+<text x="1536" y="349" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" >H</text>
+<text x="1206" y="350" font-size="15.5" font-weight="bold" fill="#78350f" text-anchor="start" >SME assessor</text>
+<text x="1206" y="374.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Scores the practical task or PoC demo against</text>
+<text x="1206" y="391.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >the rubric.</text>
+<text x="1206" y="418" font-size="12.5" font-weight="bold" fill="#b45309" text-anchor="start" >Receives: rubric per module (3)</text>
+<rect x="1190" y="450" width="370" height="110" rx="10" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5" />
+<circle cx="1536" cy="474" r="13" fill="#b45309"/>
+<text x="1536" y="479" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" >H</text>
+<text x="1206" y="480" font-size="15.5" font-weight="bold" fill="#78350f" text-anchor="start" >L&amp;D partner</text>
+<text x="1206" y="504.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Curates modules and rubric templates. Watches</text>
+<text x="1206" y="521.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >plan relevance, skill lift and drift.</text>
+<rect x="1190" y="580" width="370" height="110" rx="10" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5" />
+<circle cx="1536" cy="604" r="13" fill="#b45309"/>
+<text x="1536" y="609" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" >H</text>
+<text x="1206" y="610" font-size="15.5" font-weight="bold" fill="#78350f" text-anchor="start" >Promotion panel</text>
+<text x="1206" y="634.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Reads the evidence and gap pack, then makes the</text>
+<text x="1206" y="651.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >promotion decision outside the system.</text>
+<text x="1206" y="678" font-size="12.5" font-weight="bold" fill="#b45309" text-anchor="start" >Receives: evidence and gap pack (2)</text>
+<rect x="1190" y="705" width="370" height="115" rx="10" fill="#fdf3e3" stroke="#b45309" stroke-width="1.5" />
+<circle cx="1536" cy="729" r="13" fill="#b45309"/>
+<text x="1536" y="734" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" >H</text>
+<text x="1206" y="735" font-size="15.5" font-weight="bold" fill="#78350f" text-anchor="start" >Data steward</text>
+<text x="1206" y="759.0" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >Fixes records the gates held back and handles</text>
+<text x="1206" y="776.94" font-size="13" font-weight="normal" fill="#334155" text-anchor="start" >DPDP access and erasure requests.</text>
+<text x="1206" y="808" font-size="12.5" font-weight="bold" fill="#b45309" text-anchor="start" >Receives: held-back records (1)</text>
+<path d="M410,232.5 L440,232.5 L440,237 L488,237" fill="none" stroke="#3730a3" stroke-width="2"  marker-end="url(#i)"/>
+<path d="M410,412.5 L440,412.5 L440,237 L488,237" fill="none" stroke="#3730a3" stroke-width="2"  marker-end="url(#i)"/>
+<path d="M410,592.5 L440,592.5 L440,237 L488,237" fill="none" stroke="#3730a3" stroke-width="2"  marker-end="url(#i)"/>
+<path d="M410,755 L450,755 L450,725 L488,725" fill="none" stroke="#3730a3" stroke-width="2"  marker-end="url(#i)"/>
+<path d="M1050,200 L1075,200 L1075,760 L1188,760" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#t)"/>
+<path d="M1050,400 L1095,400 L1095,630 L1188,630" fill="none" stroke="#0f766e" stroke-width="2"  marker-end="url(#t)"/>
+<path d="M1050,575 L1115,575 L1115,375 L1188,375" fill="none" stroke="#0f766e" stroke-width="2"  marker-end="url(#t)"/>
+<path d="M1050,540 L1135,540 L1135,210 L1188,210" fill="none" stroke="#b45309" stroke-width="2"  marker-end="url(#m)"/>
+<path d="M1050,725 L1160,725 L1160,245 L1188,245" fill="none" stroke="#b45309" stroke-width="2"  marker-end="url(#m)"/>
+<rect x="40" y="830" width="1520" height="62" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+<text x="60" y="856" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start" >After approval:</text>
+<text x="180" y="856.0" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >the employee sees their own plan and rubric, learns, and submits the task or demo. The SME and manager sign it off. Results feed L&amp;D metrics such as skill lift, but are never fed back as inputs</text>
+<text x="180" y="874.63" font-size="13.5" font-weight="normal" fill="#334155" text-anchor="start" >for scoring people. Reviewer edits teach us where the drafts need tuning.</text>
+<text x="40" y="930" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="start" >Run modes</text>
+<rect x="150" y="910" width="460" height="48" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1" />
+<text x="164" y="930" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start" >Batch</text>
+<text x="164" y="948.0" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="start" >Pre-joining preparation, quarterly promotion sweep. Minutes.</text>
+<rect x="620" y="910" width="460" height="48" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1" />
+<text x="634" y="930" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start" >On demand</text>
+<text x="634" y="948.0" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="start" >Week-1 check-in, promotion nomination, PoC tagging. Seconds.</text>
+<rect x="1090" y="910" width="460" height="48" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1" />
+<text x="1104" y="930" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="start" >Event-driven</text>
+<text x="1104" y="948.0" font-size="12.5" font-weight="normal" fill="#334155" text-anchor="start" >Leave, crunch, travel, deadline move. Under 2 seconds per person.</text>
+<rect x="40" y="975" width="1520" height="105" rx="10" fill="#fdecec" stroke="#b91c1c" stroke-width="1.5" />
+<text x="60" y="1003" font-size="15.5" font-weight="bold" fill="#b91c1c" text-anchor="start" >The system must never</text>
+<text x="60" y="1031" font-size="13" font-weight="normal" fill="#7f1d1d" text-anchor="start" >✕  Approve or reject a promotion, or decide probation</text>
+<text x="560" y="1031" font-size="13" font-weight="normal" fill="#7f1d1d" text-anchor="start" >✕  Use leave, health or shift patterns to judge ability or pick content</text>
+<text x="1060" y="1031" font-size="13" font-weight="normal" fill="#7f1d1d" text-anchor="start" >✕  Use future results (post-training scores, outcomes) as inputs</text>
+<text x="60" y="1059" font-size="13" font-weight="normal" fill="#7f1d1d" text-anchor="start" >✕  Show interview, committee or calendar details to roles not allowed to see them</text>
+<text x="560" y="1059" font-size="13" font-weight="normal" fill="#7f1d1d" text-anchor="start" >✕  Keep or pass on unmasked personal data beyond the restricted raw zone</text>
+<text x="1060" y="1059" font-size="13" font-weight="normal" fill="#7f1d1d" text-anchor="start" >✕  Let unchecked LLM output reach a plan</text>
+<text x="40" y="1100" font-size="12.5" font-weight="bold" fill="#475569" text-anchor="start" >Legend:</text>
+<rect x="100" y="1088" width="16" height="14" rx="3" fill="#eef0fb" stroke="#3730a3" stroke-width="1" />
+<text x="122" y="1100" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start" >Employee and trigger</text>
+<rect x="270" y="1088" width="16" height="14" rx="3" fill="#e6f4f1" stroke="#0f766e" stroke-width="1" />
+<text x="292" y="1100" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start" >AI drafts (status DRAFT)</text>
+<circle cx="462" cy="1095" r="13" fill="#b45309"/>
+<text x="462" y="1100" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle" >H</text>
+<text x="482" y="1100" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start" >Human decision point</text>
+<line x1="1180" y1="1095" x2="1220" y2="1095" stroke="#b45309" stroke-width="2"/>
+<text x="1228" y="1100" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start" >Sent for approval</text>
+<line x1="640" y1="1095" x2="680" y2="1095" stroke="#0f766e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="688" y="1100" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start" >Held-back records go to the data steward</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyZDllYjY1NC1jZDYyLTRhOTUtYThhZC0yYjFiYTY1ODIzNTEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDhD6ABM758M09J+KZhIOsQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxZmZmMDZkOC1hYmZkLTRkNTMtYTkwNi1iMGYwNmNmYWQ1ZjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoF+EKMo/VduhLs75m8VZWVAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggNHY4Lmgkq9GcnCnobtntVEtSrLB1ggbQsWR1hZTq2uGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMR8vy+VTm2pcrmXdz9YRxUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFpymTMDg25PEcNCclS9BPWDs01a/47SR06Zpr2FQu2WZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU4fZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJkOWViNjU0LWNkNjItNGE5NS1hOGFkLTJiMWJhNjU4MjM1MS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE1NmFlZDM4LTVkM2EtNDE3NS05YWJhLTQ1NWRlYmE4OWI3NnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA0djguaCSr0ZycKehu2e1US1KssHWCBtCxZHWFlOra4aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg228LruZgmERcxgl3A4A+RyDor8e7ULZwPrgvMeYvyZeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+FpVwCxNWg06zyjRgsbZ6GBgCa3NvAcYdK5J5bZbos90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGaAN/GS7O7YtIHFCaBoL3FSqBgVyDn96qNJ6hVP4hXfvXYY6NO8oflWVweaUjtth2mT2oK8spVCEIgJzM0HmDc=</c2pa:manifest></metadata></svg>
