@@ -1,0 +1,60 @@
+flowchart TB
+  subgraph S1["STAGE 1 · An employee enters a track"]
+    A1["<b>Track A · New hire</b><br/>Offer accepted (batch)<br/>Week-1 check-in (on demand)"]
+    B1["<b>Track B · Promotion candidate</b><br/>Quarterly sweep (batch)<br/>Nomination (on demand)"]
+    C1["<b>Track C · PoC or assignment engineer</b><br/>Tagged with brief and demo date<br/>(on demand)"]
+  end
+
+  subgraph S2["STAGE 2 · AI gathers and checks the evidence"]
+    G1["<b>2.1</b> Collect resume, interview notes, JD, appraisals, 360,<br/>Week-1 notes, PoC brief, KT docs, leave and calendars<br/><b>2.2</b> Mask personal data"]
+    G2{{"<b>2.3</b> Complete, current,<br/>consistent, no exposed PII?"}}
+  end
+
+  subgraph S3["STAGE 3 · AI finds the real gaps"]
+    F1["<b>3.1</b> Compare evidence with the target role or platform<br/><b>3.2</b> Add unsaid duties from Week-1 notes, briefs, transcripts<br/><b>3.3</b> Score each gap and keep its source<br/><i>Leave, shifts and workload never change these scores</i>"]
+  end
+
+  subgraph S4["STAGE 4 · AI drafts the plan and how it will be judged"]
+    P1["<b>4.1</b> Pick modules for the gaps, prerequisites first<br/><b>4.2</b> Fit dates to the person's real weekly hours<br/><b>4.3</b> Attach task or demo, rubric, pass mark, reviewer<br/><b>4.4</b> Save as <b>DRAFT</b> with a reason per module"]
+  end
+
+  subgraph S5["STAGE 5 · Manager reviews and decides"]
+    M{{"<b>H</b> · Manager reviews:<br/>approve, edit or<br/>send back"}}
+  end
+
+  subgraph S6["STAGE 6 · Employee learns and is evaluated"]
+    E1["<b>6.1</b> Employee sees own plan and rubric<br/><b>6.2</b> Learns, then submits the task or PoC demo<br/><i>Schedule changes re-plan dates here (Figure 2)</i>"]
+    E3{{"<b>H</b> · SME scores against<br/>the rubric, manager<br/>signs off"}}
+  end
+
+  subgraph S7["STAGE 7 · Learn from outcomes"]
+    O1["Skill lift, plan relevance, reviewer edits and drift go to L&D metrics<br/><i>Outcomes are never used as inputs to score people</i>"]
+  end
+
+  Q["<b>Held back</b> in quarantine with reasons.<br/>No plan is made.<br/><b>H</b> · Data steward fixes the source and resubmits"]
+  LD(["<b>H</b> · L&D partner keeps modules<br/>and rubric templates current"])
+  PP(["<b>H</b> · Promotion panel reads the<br/>evidence pack and decides<br/>outside the system (Track B)"])
+
+  C1 & B1 & A1 --> G1 --> G2
+  G2 -- yes --> F1 --> P1 --> M
+  G2 -- no --> Q
+  LD -. catalogue .-> P1
+  F1 -. evidence pack .-> PP
+  M -- approved --> E1 --> E3
+  E3 -- passed --> O1
+
+  classDef emp fill:#eef0fb,stroke:#3730a3,color:#1e1b4b
+  classDef ai fill:#e6f4f1,stroke:#0f766e,color:#134e4a
+  classDef human fill:#fdf3e3,stroke:#b45309,color:#78350f
+  classDef hold fill:#fdecec,stroke:#b91c1c,color:#7f1d1d
+  class A1,B1,C1,E1 emp
+  class G1,G2,F1,P1,O1 ai
+  class M,PP,LD,E3 human
+  class Q hold
+  style S1 fill:#f8fafc,stroke:#94a3b8
+  style S2 fill:#f8fafc,stroke:#94a3b8
+  style S3 fill:#f8fafc,stroke:#94a3b8
+  style S4 fill:#f8fafc,stroke:#94a3b8
+  style S5 fill:#f8fafc,stroke:#94a3b8
+  style S6 fill:#f8fafc,stroke:#94a3b8
+  style S7 fill:#f8fafc,stroke:#94a3b8

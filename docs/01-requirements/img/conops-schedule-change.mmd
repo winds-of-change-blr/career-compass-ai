@@ -1,0 +1,17 @@
+flowchart LR
+  EV["<b>6a.1</b> Something changes<br/>Employee: leave, travel<br/>Manager: release crunch, quarter-end,<br/>shift duty, PoC deadline move"]
+  R1["<b>6a.2</b> AI makes a new plan version<br/>Dates and checkpoints move<br/>Modules, order and pass marks stay the same<br/>Before-and-after diff recorded"]
+  R2{{"<b>6a.3</b> Hard deadline<br/>now missed?"}}
+  N["<b>6a.4</b> Employee and manager<br/>get the new dates"]
+  R3["<b>6a.5</b> Flag at risk and suggest options:<br/>must-have modules only, more hours,<br/>or move the deadline"]
+  M{{"<b>H</b> · Manager chooses<br/>an option"}}
+  EV --> R1 --> R2
+  R2 -- no --> N
+  R2 -- yes --> R3 --> M
+  M -- choice recorded as a new event --> R1
+  classDef emp fill:#eef0fb,stroke:#3730a3,color:#1e1b4b
+  classDef ai fill:#e6f4f1,stroke:#0f766e,color:#134e4a
+  classDef human fill:#fdf3e3,stroke:#b45309,color:#78350f
+  class EV,N emp
+  class R1,R2,R3 ai
+  class M human
